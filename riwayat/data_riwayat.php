@@ -12,6 +12,7 @@ $sql = "SELECT t.id, t.kode_transaksi, t.nama_pembeli, t.total_bayar, t.tanggal_
 
 $data = mysqli_query($koneksi, $sql);
 
+
 $array = mysqli_fetch_all($data, MYSQLI_ASSOC);
 
 ?>
