@@ -2,7 +2,6 @@
 session_start();
 
 // menghubungkan ke database
-
 require_once($_SERVER["DOCUMENT_ROOT"] . "/UAS-Kelompok4-SistemPenjualanTiketBioskop/config/koneksi.php");
 
 // mengambil username dan password dari form
@@ -11,11 +10,7 @@ $password = $_POST["password"] ?? "";
 
 // mengecek apakah username dan password kosong
 if ($username == "" || $password == "") {
-<<<<<<< HEAD
     header("Location: /UAS-Kelompok4-SistemPenjualanTiketBioskop/login.php?error=empty");
-=======
-    header("Location: /UAS-TiketBioskopLatihan/login.php?error=empty");
->>>>>>> main
     exit;
 }
 
@@ -47,17 +42,13 @@ if ($user && password_verify($password, $user["password"])) {
     $_SESSION["nama_lengkap"] = $user["nama_lengkap"];
     $_SESSION["role"] = $user["role"];
 
-    header("Location: /UAS-TiketBioskopLatihan/dashboard.php");
+    header("Location: /UAS-Kelompok4-SistemPenjualanTiketBioskop/dashboard.php");
     exit;
 
 } else {
 
     // jika username atau password salah
-<<<<<<< HEAD
     header("Location: /UAS-Kelompok4-SistemPenjualanTiketBioskop/login.php?error=invalid");
-=======
-    header("Location: /UAS-TiketBioskopLatihan/login.php?error=invalid");
->>>>>>> main
     exit;
 }
 ?>

@@ -9,11 +9,7 @@ if (session_status() == PHP_SESSION_NONE) {
 
 // mengecek apakah pengguna sudah login
 if (!isset($_SESSION["user_id"])) {
-<<<<<<< HEAD
     header("Location: /UAS-Kelompok4-SistemPenjualanTiketBioskop/login.php");
-=======
-    header("Location: /UAS-TiketBioskopLatihan/login.php");
->>>>>>> main
     exit;
 }
 ?>
